@@ -1,0 +1,3138 @@
+[
+  {
+    "character": "四国めたん",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shikoku_metan-normal-001.D9FQX0-3.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shikoku_metan-normal-001.D9FQX0-3.wav",
+            "filename": "shikoku_metan-normal-001.D9FQX0-3.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shikoku_metan-normal-002.B7UuYf3e.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shikoku_metan-normal-002.B7UuYf3e.wav",
+            "filename": "shikoku_metan-normal-002.B7UuYf3e.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shikoku_metan-normal-003.BJPS0TKT.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shikoku_metan-normal-003.BJPS0TKT.wav",
+            "filename": "shikoku_metan-normal-003.BJPS0TKT.wav"
+          }
+        ]
+      },
+      {
+        "style": "あまあま",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shikoku_metan-ama-001.KKvbT7OM.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shikoku_metan-ama-001.KKvbT7OM.wav",
+            "filename": "shikoku_metan-ama-001.KKvbT7OM.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shikoku_metan-ama-002.Nt-wEV5V.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shikoku_metan-ama-002.Nt-wEV5V.wav",
+            "filename": "shikoku_metan-ama-002.Nt-wEV5V.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shikoku_metan-ama-003.CjtgfN57.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shikoku_metan-ama-003.CjtgfN57.wav",
+            "filename": "shikoku_metan-ama-003.CjtgfN57.wav"
+          }
+        ]
+      },
+      {
+        "style": "ツンツン",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shikoku_metan-tsun-001.GCrVVgJt.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shikoku_metan-tsun-001.GCrVVgJt.wav",
+            "filename": "shikoku_metan-tsun-001.GCrVVgJt.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shikoku_metan-tsun-002.Dtcpq8Ij.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shikoku_metan-tsun-002.Dtcpq8Ij.wav",
+            "filename": "shikoku_metan-tsun-002.Dtcpq8Ij.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shikoku_metan-tsun-003.klK43oj2.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shikoku_metan-tsun-003.klK43oj2.wav",
+            "filename": "shikoku_metan-tsun-003.klK43oj2.wav"
+          }
+        ]
+      },
+      {
+        "style": "セクシー",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shikoku_metan-sexy-001.rOtE_ZRW.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shikoku_metan-sexy-001.rOtE_ZRW.wav",
+            "filename": "shikoku_metan-sexy-001.rOtE_ZRW.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shikoku_metan-sexy-002.BQDOpXyn.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shikoku_metan-sexy-002.BQDOpXyn.wav",
+            "filename": "shikoku_metan-sexy-002.BQDOpXyn.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shikoku_metan-sexy-003.BxvqGdA8.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shikoku_metan-sexy-003.BxvqGdA8.wav",
+            "filename": "shikoku_metan-sexy-003.BxvqGdA8.wav"
+          }
+        ]
+      },
+      {
+        "style": "ささやき",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shikoku_metan-whis-001.ChD63mOT.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shikoku_metan-whis-001.ChD63mOT.wav",
+            "filename": "shikoku_metan-whis-001.ChD63mOT.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shikoku_metan-whis-002.DlLa1nNM.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shikoku_metan-whis-002.DlLa1nNM.wav",
+            "filename": "shikoku_metan-whis-002.DlLa1nNM.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shikoku_metan-whis-003.DJAtLH7S.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shikoku_metan-whis-003.DJAtLH7S.wav",
+            "filename": "shikoku_metan-whis-003.DJAtLH7S.wav"
+          }
+        ]
+      },
+      {
+        "style": "ヒソヒソ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shikoku_metan-hiso-001.DUx1hQEm.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shikoku_metan-hiso-001.DUx1hQEm.wav",
+            "filename": "shikoku_metan-hiso-001.DUx1hQEm.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shikoku_metan-hiso-002.O1huLp8G.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shikoku_metan-hiso-002.O1huLp8G.wav",
+            "filename": "shikoku_metan-hiso-002.O1huLp8G.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shikoku_metan-hiso-003.MYI0D3XY.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shikoku_metan-hiso-003.MYI0D3XY.wav",
+            "filename": "shikoku_metan-hiso-003.MYI0D3XY.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "ずんだもん",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-normal-001.DlxPrwB-.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-normal-001.DlxPrwB-.wav",
+            "filename": "zundamon-normal-001.DlxPrwB-.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-normal-002.kPSKU_VH.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-normal-002.kPSKU_VH.wav",
+            "filename": "zundamon-normal-002.kPSKU_VH.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-normal-003.BKjvVfSJ.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-normal-003.BKjvVfSJ.wav",
+            "filename": "zundamon-normal-003.BKjvVfSJ.wav"
+          }
+        ]
+      },
+      {
+        "style": "あまあま",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-ama-001.CdtTsG9B.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-ama-001.CdtTsG9B.wav",
+            "filename": "zundamon-ama-001.CdtTsG9B.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-ama-002.BFarXSE_.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-ama-002.BFarXSE_.wav",
+            "filename": "zundamon-ama-002.BFarXSE_.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-ama-003.WxzmDG_P.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-ama-003.WxzmDG_P.wav",
+            "filename": "zundamon-ama-003.WxzmDG_P.wav"
+          }
+        ]
+      },
+      {
+        "style": "ツンツン",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-tsun-001.CTIZb6DG.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-tsun-001.CTIZb6DG.wav",
+            "filename": "zundamon-tsun-001.CTIZb6DG.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-tsun-002.BtBSwxw1.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-tsun-002.BtBSwxw1.wav",
+            "filename": "zundamon-tsun-002.BtBSwxw1.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-tsun-003.D77rQ-o_.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-tsun-003.D77rQ-o_.wav",
+            "filename": "zundamon-tsun-003.D77rQ-o_.wav"
+          }
+        ]
+      },
+      {
+        "style": "セクシー",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-sexy-001.BxRHwP5J.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-sexy-001.BxRHwP5J.wav",
+            "filename": "zundamon-sexy-001.BxRHwP5J.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-sexy-002.D_5j0pTM.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-sexy-002.D_5j0pTM.wav",
+            "filename": "zundamon-sexy-002.D_5j0pTM.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-sexy-003.6rAajlHp.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-sexy-003.6rAajlHp.wav",
+            "filename": "zundamon-sexy-003.6rAajlHp.wav"
+          }
+        ]
+      },
+      {
+        "style": "ささやき",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-whis-001.AzNBvU4F.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-whis-001.AzNBvU4F.wav",
+            "filename": "zundamon-whis-001.AzNBvU4F.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-whis-002.BcayvpjD.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-whis-002.BcayvpjD.wav",
+            "filename": "zundamon-whis-002.BcayvpjD.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-whis-003.B-D47CxC.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-whis-003.B-D47CxC.wav",
+            "filename": "zundamon-whis-003.B-D47CxC.wav"
+          }
+        ]
+      },
+      {
+        "style": "ヒソヒソ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-hiso-001.BGNoTvtX.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-hiso-001.BGNoTvtX.wav",
+            "filename": "zundamon-hiso-001.BGNoTvtX.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-hiso-002.BM4wZNiE.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-hiso-002.BM4wZNiE.wav",
+            "filename": "zundamon-hiso-002.BM4wZNiE.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-hiso-003.DHoiWJf2.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-hiso-003.DHoiWJf2.wav",
+            "filename": "zundamon-hiso-003.DHoiWJf2.wav"
+          }
+        ]
+      },
+      {
+        "style": "ヘロヘロ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-herohero-001.BsFu9HLT.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-herohero-001.BsFu9HLT.wav",
+            "filename": "zundamon-herohero-001.BsFu9HLT.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-herohero-002.Dtscd8Pd.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-herohero-002.Dtscd8Pd.wav",
+            "filename": "zundamon-herohero-002.Dtscd8Pd.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-herohero-003.nzIexrrt.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-herohero-003.nzIexrrt.wav",
+            "filename": "zundamon-herohero-003.nzIexrrt.wav"
+          }
+        ]
+      },
+      {
+        "style": "なみだめ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-namidame-001.CfbdERVG.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-namidame-001.CfbdERVG.wav",
+            "filename": "zundamon-namidame-001.CfbdERVG.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-namidame-002.C96m58jO.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-namidame-002.C96m58jO.wav",
+            "filename": "zundamon-namidame-002.C96m58jO.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zundamon-namidame-003.C3fcrikP.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zundamon-namidame-003.C3fcrikP.wav",
+            "filename": "zundamon-namidame-003.C3fcrikP.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "春日部つむぎ",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kasukabe_tsumugi-normal-001.BwyhSI7J.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kasukabe_tsumugi-normal-001.BwyhSI7J.wav",
+            "filename": "kasukabe_tsumugi-normal-001.BwyhSI7J.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kasukabe_tsumugi-normal-002.BVavXUVF.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kasukabe_tsumugi-normal-002.BVavXUVF.wav",
+            "filename": "kasukabe_tsumugi-normal-002.BVavXUVF.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kasukabe_tsumugi-normal-003.DYL_VA8c.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kasukabe_tsumugi-normal-003.DYL_VA8c.wav",
+            "filename": "kasukabe_tsumugi-normal-003.DYL_VA8c.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "雨晴はう",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/amehare_hau-normal-001.DpTlIWjq.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/amehare_hau-normal-001.DpTlIWjq.wav",
+            "filename": "amehare_hau-normal-001.DpTlIWjq.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/amehare_hau-normal-002.DBSWo9Xo.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/amehare_hau-normal-002.DBSWo9Xo.wav",
+            "filename": "amehare_hau-normal-002.DBSWo9Xo.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/amehare_hau-normal-003.DTOtYKy_.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/amehare_hau-normal-003.DTOtYKy_.wav",
+            "filename": "amehare_hau-normal-003.DTOtYKy_.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "波音リツ",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/namine_ritsu-normal-001.CgP7yWbM.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/namine_ritsu-normal-001.CgP7yWbM.wav",
+            "filename": "namine_ritsu-normal-001.CgP7yWbM.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/namine_ritsu-normal-002.CpK7ytjx.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/namine_ritsu-normal-002.CpK7ytjx.wav",
+            "filename": "namine_ritsu-normal-002.CpK7ytjx.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/namine_ritsu-normal-003.cD5mKJrx.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/namine_ritsu-normal-003.cD5mKJrx.wav",
+            "filename": "namine_ritsu-normal-003.cD5mKJrx.wav"
+          }
+        ]
+      },
+      {
+        "style": "クイーン",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/namine_ritsu-queen-001.D37WV45p.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/namine_ritsu-queen-001.D37WV45p.wav",
+            "filename": "namine_ritsu-queen-001.D37WV45p.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/namine_ritsu-queen-002.DjVoZomE.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/namine_ritsu-queen-002.DjVoZomE.wav",
+            "filename": "namine_ritsu-queen-002.DjVoZomE.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/namine_ritsu-queen-003.DjZYNRSt.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/namine_ritsu-queen-003.DjZYNRSt.wav",
+            "filename": "namine_ritsu-queen-003.DjZYNRSt.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "玄野武宏",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kurono_takehiro-normal-001.DrXPwsem.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kurono_takehiro-normal-001.DrXPwsem.wav",
+            "filename": "kurono_takehiro-normal-001.DrXPwsem.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kurono_takehiro-normal-002.C1b-3iv6.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kurono_takehiro-normal-002.C1b-3iv6.wav",
+            "filename": "kurono_takehiro-normal-002.C1b-3iv6.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kurono_takehiro-normal-003.D31F6SSq.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kurono_takehiro-normal-003.D31F6SSq.wav",
+            "filename": "kurono_takehiro-normal-003.D31F6SSq.wav"
+          }
+        ]
+      },
+      {
+        "style": "喜び",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kurono_takehiro-fun-001.BgjinPY4.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kurono_takehiro-fun-001.BgjinPY4.wav",
+            "filename": "kurono_takehiro-fun-001.BgjinPY4.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kurono_takehiro-fun-002.B86j7oau.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kurono_takehiro-fun-002.B86j7oau.wav",
+            "filename": "kurono_takehiro-fun-002.B86j7oau.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kurono_takehiro-fun-003.BHif1KaD.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kurono_takehiro-fun-003.BHif1KaD.wav",
+            "filename": "kurono_takehiro-fun-003.BHif1KaD.wav"
+          }
+        ]
+      },
+      {
+        "style": "ツンギレ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kurono_takehiro-angry-001.3YW08Nkm.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kurono_takehiro-angry-001.3YW08Nkm.wav",
+            "filename": "kurono_takehiro-angry-001.3YW08Nkm.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kurono_takehiro-angry-002.BMWClVNN.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kurono_takehiro-angry-002.BMWClVNN.wav",
+            "filename": "kurono_takehiro-angry-002.BMWClVNN.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kurono_takehiro-angry-003.CGGBiF_s.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kurono_takehiro-angry-003.CGGBiF_s.wav",
+            "filename": "kurono_takehiro-angry-003.CGGBiF_s.wav"
+          }
+        ]
+      },
+      {
+        "style": "悲しみ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kurono_takehiro-sad-001.44h1EIw5.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kurono_takehiro-sad-001.44h1EIw5.wav",
+            "filename": "kurono_takehiro-sad-001.44h1EIw5.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kurono_takehiro-sad-002.BiQtHwaW.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kurono_takehiro-sad-002.BiQtHwaW.wav",
+            "filename": "kurono_takehiro-sad-002.BiQtHwaW.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kurono_takehiro-sad-003.BZhZdOGi.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kurono_takehiro-sad-003.BZhZdOGi.wav",
+            "filename": "kurono_takehiro-sad-003.BZhZdOGi.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "白上虎太郎",
+    "styles": [
+      {
+        "style": "ふつう",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shirakami_kotarou-normal-001.UMB0FK_4.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shirakami_kotarou-normal-001.UMB0FK_4.wav",
+            "filename": "shirakami_kotarou-normal-001.UMB0FK_4.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shirakami_kotarou-normal-002.BGQ61Wee.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shirakami_kotarou-normal-002.BGQ61Wee.wav",
+            "filename": "shirakami_kotarou-normal-002.BGQ61Wee.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shirakami_kotarou-normal-003.Dl-Z4nQA.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shirakami_kotarou-normal-003.Dl-Z4nQA.wav",
+            "filename": "shirakami_kotarou-normal-003.Dl-Z4nQA.wav"
+          }
+        ]
+      },
+      {
+        "style": "わーい",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shirakami_kotarou-joy-001.BCq5M9Nk.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shirakami_kotarou-joy-001.BCq5M9Nk.wav",
+            "filename": "shirakami_kotarou-joy-001.BCq5M9Nk.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shirakami_kotarou-joy-002.2ws_k8fT.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shirakami_kotarou-joy-002.2ws_k8fT.wav",
+            "filename": "shirakami_kotarou-joy-002.2ws_k8fT.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shirakami_kotarou-joy-003.uhGvTcr7.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shirakami_kotarou-joy-003.uhGvTcr7.wav",
+            "filename": "shirakami_kotarou-joy-003.uhGvTcr7.wav"
+          }
+        ]
+      },
+      {
+        "style": "おこ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shirakami_kotarou-angry-001.DQpGU7_h.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shirakami_kotarou-angry-001.DQpGU7_h.wav",
+            "filename": "shirakami_kotarou-angry-001.DQpGU7_h.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shirakami_kotarou-angry-002.CLRJANI5.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shirakami_kotarou-angry-002.CLRJANI5.wav",
+            "filename": "shirakami_kotarou-angry-002.CLRJANI5.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shirakami_kotarou-angry-003.DGNbZJtO.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shirakami_kotarou-angry-003.DGNbZJtO.wav",
+            "filename": "shirakami_kotarou-angry-003.DGNbZJtO.wav"
+          }
+        ]
+      },
+      {
+        "style": "びくびく",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shirakami_kotarou-biku-001.CCU47fyl.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shirakami_kotarou-biku-001.CCU47fyl.wav",
+            "filename": "shirakami_kotarou-biku-001.CCU47fyl.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shirakami_kotarou-biku-002.DkgKgd5D.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shirakami_kotarou-biku-002.DkgKgd5D.wav",
+            "filename": "shirakami_kotarou-biku-002.DkgKgd5D.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shirakami_kotarou-biku-003.GsQyPXgg.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shirakami_kotarou-biku-003.GsQyPXgg.wav",
+            "filename": "shirakami_kotarou-biku-003.GsQyPXgg.wav"
+          }
+        ]
+      },
+      {
+        "style": "びえーん",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shirakami_kotarou-cry-001.CFAXWf_G.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shirakami_kotarou-cry-001.CFAXWf_G.wav",
+            "filename": "shirakami_kotarou-cry-001.CFAXWf_G.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shirakami_kotarou-cry-002.CjuRoN82.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shirakami_kotarou-cry-002.CjuRoN82.wav",
+            "filename": "shirakami_kotarou-cry-002.CjuRoN82.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/shirakami_kotarou-cry-003.BNQ8VyHX.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/shirakami_kotarou-cry-003.BNQ8VyHX.wav",
+            "filename": "shirakami_kotarou-cry-003.BNQ8VyHX.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "青山龍星",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-normal-001.DBorMSZv.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-normal-001.DBorMSZv.wav",
+            "filename": "aoyama_ryusei-normal-001.DBorMSZv.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-normal-002.BDwy398X.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-normal-002.BDwy398X.wav",
+            "filename": "aoyama_ryusei-normal-002.BDwy398X.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-normal-003.Bp81_6i3.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-normal-003.Bp81_6i3.wav",
+            "filename": "aoyama_ryusei-normal-003.Bp81_6i3.wav"
+          }
+        ]
+      },
+      {
+        "style": "熱血",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-eager-001.D218lO0F.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-eager-001.D218lO0F.wav",
+            "filename": "aoyama_ryusei-eager-001.D218lO0F.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-eager-002.DFZhmgH4.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-eager-002.DFZhmgH4.wav",
+            "filename": "aoyama_ryusei-eager-002.DFZhmgH4.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-eager-003.B7DyOZzo.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-eager-003.B7DyOZzo.wav",
+            "filename": "aoyama_ryusei-eager-003.B7DyOZzo.wav"
+          }
+        ]
+      },
+      {
+        "style": "不機嫌",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-grumpy-001.BOSylGBS.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-grumpy-001.BOSylGBS.wav",
+            "filename": "aoyama_ryusei-grumpy-001.BOSylGBS.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-grumpy-002.C-HxmKM9.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-grumpy-002.C-HxmKM9.wav",
+            "filename": "aoyama_ryusei-grumpy-002.C-HxmKM9.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-grumpy-003.C-lPkmOk.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-grumpy-003.C-lPkmOk.wav",
+            "filename": "aoyama_ryusei-grumpy-003.C-lPkmOk.wav"
+          }
+        ]
+      },
+      {
+        "style": "喜び",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-happy-001.DtJzbNJG.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-happy-001.DtJzbNJG.wav",
+            "filename": "aoyama_ryusei-happy-001.DtJzbNJG.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-happy-002.JGwSaUOO.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-happy-002.JGwSaUOO.wav",
+            "filename": "aoyama_ryusei-happy-002.JGwSaUOO.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-happy-003.qkxbmmVq.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-happy-003.qkxbmmVq.wav",
+            "filename": "aoyama_ryusei-happy-003.qkxbmmVq.wav"
+          }
+        ]
+      },
+      {
+        "style": "しっとり",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-mellow-001.cjr88y5t.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-mellow-001.cjr88y5t.wav",
+            "filename": "aoyama_ryusei-mellow-001.cjr88y5t.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-mellow-002.f19yGSJ6.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-mellow-002.f19yGSJ6.wav",
+            "filename": "aoyama_ryusei-mellow-002.f19yGSJ6.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-mellow-003.CyhR8blu.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-mellow-003.CyhR8blu.wav",
+            "filename": "aoyama_ryusei-mellow-003.CyhR8blu.wav"
+          }
+        ]
+      },
+      {
+        "style": "かなしみ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-sad-001.DRBSnweL.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-sad-001.DRBSnweL.wav",
+            "filename": "aoyama_ryusei-sad-001.DRBSnweL.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-sad-002.Ck829rBO.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-sad-002.Ck829rBO.wav",
+            "filename": "aoyama_ryusei-sad-002.Ck829rBO.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-sad-003.B7re6DVx.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-sad-003.B7re6DVx.wav",
+            "filename": "aoyama_ryusei-sad-003.B7re6DVx.wav"
+          }
+        ]
+      },
+      {
+        "style": "囁き",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-whisper-001.CqQO66NM.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-whisper-001.CqQO66NM.wav",
+            "filename": "aoyama_ryusei-whisper-001.CqQO66NM.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-whisper-002.BVVHIV7J.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-whisper-002.BVVHIV7J.wav",
+            "filename": "aoyama_ryusei-whisper-002.BVVHIV7J.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aoyama_ryusei-whisper-003.EbWKksjI.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aoyama_ryusei-whisper-003.EbWKksjI.wav",
+            "filename": "aoyama_ryusei-whisper-003.EbWKksjI.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "冥鳴ひまり",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/meimei_himari-normal-001.D5oqbi3_.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/meimei_himari-normal-001.D5oqbi3_.wav",
+            "filename": "meimei_himari-normal-001.D5oqbi3_.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/meimei_himari-normal-002.D2FN91p9.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/meimei_himari-normal-002.D2FN91p9.wav",
+            "filename": "meimei_himari-normal-002.D2FN91p9.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/meimei_himari-normal-003.DnWtslWg.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/meimei_himari-normal-003.DnWtslWg.wav",
+            "filename": "meimei_himari-normal-003.DnWtslWg.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "九州そら",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kyushu_sora-normal-001.Bon0IOOx.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kyushu_sora-normal-001.Bon0IOOx.wav",
+            "filename": "kyushu_sora-normal-001.Bon0IOOx.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kyushu_sora-normal-002.Bg2lfvwi.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kyushu_sora-normal-002.Bg2lfvwi.wav",
+            "filename": "kyushu_sora-normal-002.Bg2lfvwi.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kyushu_sora-normal-003.CGzGNW4z.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kyushu_sora-normal-003.CGzGNW4z.wav",
+            "filename": "kyushu_sora-normal-003.CGzGNW4z.wav"
+          }
+        ]
+      },
+      {
+        "style": "あまあま",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kyushu_sora-ama-001.CnapkNlH.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kyushu_sora-ama-001.CnapkNlH.wav",
+            "filename": "kyushu_sora-ama-001.CnapkNlH.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kyushu_sora-ama-002.rk_iMjXr.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kyushu_sora-ama-002.rk_iMjXr.wav",
+            "filename": "kyushu_sora-ama-002.rk_iMjXr.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kyushu_sora-ama-003.BtQE5bFL.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kyushu_sora-ama-003.BtQE5bFL.wav",
+            "filename": "kyushu_sora-ama-003.BtQE5bFL.wav"
+          }
+        ]
+      },
+      {
+        "style": "ツンツン",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kyushu_sora-tsun-001.BOdGXgkQ.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kyushu_sora-tsun-001.BOdGXgkQ.wav",
+            "filename": "kyushu_sora-tsun-001.BOdGXgkQ.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kyushu_sora-tsun-002.CT-ObLUt.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kyushu_sora-tsun-002.CT-ObLUt.wav",
+            "filename": "kyushu_sora-tsun-002.CT-ObLUt.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kyushu_sora-tsun-003.CGsplBu0.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kyushu_sora-tsun-003.CGsplBu0.wav",
+            "filename": "kyushu_sora-tsun-003.CGsplBu0.wav"
+          }
+        ]
+      },
+      {
+        "style": "セクシー",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kyushu_sora-sexy-001.CZvZV7VM.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kyushu_sora-sexy-001.CZvZV7VM.wav",
+            "filename": "kyushu_sora-sexy-001.CZvZV7VM.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kyushu_sora-sexy-002.CwD-IsYk.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kyushu_sora-sexy-002.CwD-IsYk.wav",
+            "filename": "kyushu_sora-sexy-002.CwD-IsYk.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kyushu_sora-sexy-003.CKQNDoy3.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kyushu_sora-sexy-003.CKQNDoy3.wav",
+            "filename": "kyushu_sora-sexy-003.CKQNDoy3.wav"
+          }
+        ]
+      },
+      {
+        "style": "ささやき",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kyushu_sora-whis-001.BMFHAWtw.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kyushu_sora-whis-001.BMFHAWtw.wav",
+            "filename": "kyushu_sora-whis-001.BMFHAWtw.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kyushu_sora-whis-002.DOy1PAmv.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kyushu_sora-whis-002.DOy1PAmv.wav",
+            "filename": "kyushu_sora-whis-002.DOy1PAmv.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kyushu_sora-whis-003.Lv0WVtYT.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kyushu_sora-whis-003.Lv0WVtYT.wav",
+            "filename": "kyushu_sora-whis-003.Lv0WVtYT.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "もち子さん",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/mochikosan-normal-001.3NwFJxH5.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/mochikosan-normal-001.3NwFJxH5.wav",
+            "filename": "mochikosan-normal-001.3NwFJxH5.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/mochikosan-normal-002.tfnV6L4m.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/mochikosan-normal-002.tfnV6L4m.wav",
+            "filename": "mochikosan-normal-002.tfnV6L4m.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/mochikosan-normal-003.rNoBeAQB.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/mochikosan-normal-003.rNoBeAQB.wav",
+            "filename": "mochikosan-normal-003.rNoBeAQB.wav"
+          }
+        ]
+      },
+      {
+        "style": "セクシー／あん子",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/mochikosan-sexy-001.Byp81nXy.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/mochikosan-sexy-001.Byp81nXy.wav",
+            "filename": "mochikosan-sexy-001.Byp81nXy.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/mochikosan-sexy-002.BNy8gF1Y.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/mochikosan-sexy-002.BNy8gF1Y.wav",
+            "filename": "mochikosan-sexy-002.BNy8gF1Y.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/mochikosan-sexy-003.C9qYNob8.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/mochikosan-sexy-003.C9qYNob8.wav",
+            "filename": "mochikosan-sexy-003.C9qYNob8.wav"
+          }
+        ]
+      },
+      {
+        "style": "泣き",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/mochikosan-cry-001.BSomxUoH.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/mochikosan-cry-001.BSomxUoH.wav",
+            "filename": "mochikosan-cry-001.BSomxUoH.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/mochikosan-cry-002.Cw0bbXdO.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/mochikosan-cry-002.Cw0bbXdO.wav",
+            "filename": "mochikosan-cry-002.Cw0bbXdO.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/mochikosan-cry-003.CcjofpZz.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/mochikosan-cry-003.CcjofpZz.wav",
+            "filename": "mochikosan-cry-003.CcjofpZz.wav"
+          }
+        ]
+      },
+      {
+        "style": "怒り",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/mochikosan-angry-001.Dwk8o9aD.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/mochikosan-angry-001.Dwk8o9aD.wav",
+            "filename": "mochikosan-angry-001.Dwk8o9aD.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/mochikosan-angry-002.ZoW4PIgd.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/mochikosan-angry-002.ZoW4PIgd.wav",
+            "filename": "mochikosan-angry-002.ZoW4PIgd.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/mochikosan-angry-003.D0ZGzE-y.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/mochikosan-angry-003.D0ZGzE-y.wav",
+            "filename": "mochikosan-angry-003.D0ZGzE-y.wav"
+          }
+        ]
+      },
+      {
+        "style": "喜び",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/mochikosan-joy-001.DYDSWo7z.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/mochikosan-joy-001.DYDSWo7z.wav",
+            "filename": "mochikosan-joy-001.DYDSWo7z.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/mochikosan-joy-002.CUb3DOHh.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/mochikosan-joy-002.CUb3DOHh.wav",
+            "filename": "mochikosan-joy-002.CUb3DOHh.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/mochikosan-joy-003.Du8qIBA3.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/mochikosan-joy-003.Du8qIBA3.wav",
+            "filename": "mochikosan-joy-003.Du8qIBA3.wav"
+          }
+        ]
+      },
+      {
+        "style": "のんびり",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/mochikosan-relax-001.FB2oclPv.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/mochikosan-relax-001.FB2oclPv.wav",
+            "filename": "mochikosan-relax-001.FB2oclPv.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/mochikosan-relax-002.vfrqz9cg.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/mochikosan-relax-002.vfrqz9cg.wav",
+            "filename": "mochikosan-relax-002.vfrqz9cg.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/mochikosan-relax-003.DqT_iyJt.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/mochikosan-relax-003.DqT_iyJt.wav",
+            "filename": "mochikosan-relax-003.DqT_iyJt.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "剣崎雌雄",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kenzaki_mesuo-normal-001.BR4giqW7.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kenzaki_mesuo-normal-001.BR4giqW7.wav",
+            "filename": "kenzaki_mesuo-normal-001.BR4giqW7.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kenzaki_mesuo-normal-002.LkD0CLnH.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kenzaki_mesuo-normal-002.LkD0CLnH.wav",
+            "filename": "kenzaki_mesuo-normal-002.LkD0CLnH.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kenzaki_mesuo-normal-003.YfxmjtL0.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kenzaki_mesuo-normal-003.YfxmjtL0.wav",
+            "filename": "kenzaki_mesuo-normal-003.YfxmjtL0.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "WhiteCUL",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/white_cul-normal-001.9MPrFlt_.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/white_cul-normal-001.9MPrFlt_.wav",
+            "filename": "white_cul-normal-001.9MPrFlt_.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/white_cul-normal-002.D5IU_rJT.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/white_cul-normal-002.D5IU_rJT.wav",
+            "filename": "white_cul-normal-002.D5IU_rJT.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/white_cul-normal-003.Drtrlgky.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/white_cul-normal-003.Drtrlgky.wav",
+            "filename": "white_cul-normal-003.Drtrlgky.wav"
+          }
+        ]
+      },
+      {
+        "style": "たのしい",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/white_cul-joy-001.BAa96ACt.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/white_cul-joy-001.BAa96ACt.wav",
+            "filename": "white_cul-joy-001.BAa96ACt.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/white_cul-joy-002.D5ovnvu5.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/white_cul-joy-002.D5ovnvu5.wav",
+            "filename": "white_cul-joy-002.D5ovnvu5.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/white_cul-joy-003.BvkVD-Xs.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/white_cul-joy-003.BvkVD-Xs.wav",
+            "filename": "white_cul-joy-003.BvkVD-Xs.wav"
+          }
+        ]
+      },
+      {
+        "style": "かなしい",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/white_cul-sad-001.BAao_QT2.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/white_cul-sad-001.BAao_QT2.wav",
+            "filename": "white_cul-sad-001.BAao_QT2.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/white_cul-sad-002.D7FBx1yp.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/white_cul-sad-002.D7FBx1yp.wav",
+            "filename": "white_cul-sad-002.D7FBx1yp.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/white_cul-sad-003.BIBy0g_A.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/white_cul-sad-003.BIBy0g_A.wav",
+            "filename": "white_cul-sad-003.BIBy0g_A.wav"
+          }
+        ]
+      },
+      {
+        "style": "びえーん",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/white_cul-cry-001.BG2K49F7.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/white_cul-cry-001.BG2K49F7.wav",
+            "filename": "white_cul-cry-001.BG2K49F7.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/white_cul-cry-002.CE6cfJmb.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/white_cul-cry-002.CE6cfJmb.wav",
+            "filename": "white_cul-cry-002.CE6cfJmb.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/white_cul-cry-003.hWqZ2DLI.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/white_cul-cry-003.hWqZ2DLI.wav",
+            "filename": "white_cul-cry-003.hWqZ2DLI.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "後鬼",
+    "styles": [
+      {
+        "style": "人間ver.",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/goki-normal-001.DyVxvlA3.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/goki-normal-001.DyVxvlA3.wav",
+            "filename": "goki-normal-001.DyVxvlA3.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/goki-normal-002.Cp1vH42k.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/goki-normal-002.Cp1vH42k.wav",
+            "filename": "goki-normal-002.Cp1vH42k.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/goki-normal-003.DNGZ0lAu.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/goki-normal-003.DNGZ0lAu.wav",
+            "filename": "goki-normal-003.DNGZ0lAu.wav"
+          }
+        ]
+      },
+      {
+        "style": "ぬいぐるみver.",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/goki-nuigurumi-001.CaY6figA.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/goki-nuigurumi-001.CaY6figA.wav",
+            "filename": "goki-nuigurumi-001.CaY6figA.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/goki-nuigurumi-002.kg7oUQwS.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/goki-nuigurumi-002.kg7oUQwS.wav",
+            "filename": "goki-nuigurumi-002.kg7oUQwS.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/goki-nuigurumi-003.D-DudoSk.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/goki-nuigurumi-003.D-DudoSk.wav",
+            "filename": "goki-nuigurumi-003.D-DudoSk.wav"
+          }
+        ]
+      },
+      {
+        "style": "人間（怒り）ver.",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/goki-angry-001.-G63l_cd.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/goki-angry-001.-G63l_cd.wav",
+            "filename": "goki-angry-001.-G63l_cd.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/goki-angry-002.Bae8AVeD.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/goki-angry-002.Bae8AVeD.wav",
+            "filename": "goki-angry-002.Bae8AVeD.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/goki-angry-003.BOnAzB2Q.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/goki-angry-003.BOnAzB2Q.wav",
+            "filename": "goki-angry-003.BOnAzB2Q.wav"
+          }
+        ]
+      },
+      {
+        "style": "鬼ver.",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/goki-oni-001.BxEwLkN7.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/goki-oni-001.BxEwLkN7.wav",
+            "filename": "goki-oni-001.BxEwLkN7.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/goki-oni-002.ByJ0vmEQ.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/goki-oni-002.ByJ0vmEQ.wav",
+            "filename": "goki-oni-002.ByJ0vmEQ.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/goki-oni-003.BUmeIEHc.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/goki-oni-003.BUmeIEHc.wav",
+            "filename": "goki-oni-003.BUmeIEHc.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "No.7",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/number_seven-normal-001.BahX7GIQ.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/number_seven-normal-001.BahX7GIQ.wav",
+            "filename": "number_seven-normal-001.BahX7GIQ.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/number_seven-normal-002.OPv30o-e.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/number_seven-normal-002.OPv30o-e.wav",
+            "filename": "number_seven-normal-002.OPv30o-e.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/number_seven-normal-003.ds1JG_8N.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/number_seven-normal-003.ds1JG_8N.wav",
+            "filename": "number_seven-normal-003.ds1JG_8N.wav"
+          }
+        ]
+      },
+      {
+        "style": "アナウンス",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/number_seven-announce-001.2glzAQjK.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/number_seven-announce-001.2glzAQjK.wav",
+            "filename": "number_seven-announce-001.2glzAQjK.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/number_seven-announce-002.NJ-8tJQw.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/number_seven-announce-002.NJ-8tJQw.wav",
+            "filename": "number_seven-announce-002.NJ-8tJQw.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/number_seven-announce-003.tHmA87q8.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/number_seven-announce-003.tHmA87q8.wav",
+            "filename": "number_seven-announce-003.tHmA87q8.wav"
+          }
+        ]
+      },
+      {
+        "style": "読み聞かせ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/number_seven-reading-001.11m5tWib.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/number_seven-reading-001.11m5tWib.wav",
+            "filename": "number_seven-reading-001.11m5tWib.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/number_seven-reading-002.BNZIckXN.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/number_seven-reading-002.BNZIckXN.wav",
+            "filename": "number_seven-reading-002.BNZIckXN.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/number_seven-reading-003.Dwo8uSiN.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/number_seven-reading-003.Dwo8uSiN.wav",
+            "filename": "number_seven-reading-003.Dwo8uSiN.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "ちび式じい",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chibishikiji-normal-001.DSVUU3d9.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chibishikiji-normal-001.DSVUU3d9.wav",
+            "filename": "chibishikiji-normal-001.DSVUU3d9.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chibishikiji-normal-002.C97NKDzP.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chibishikiji-normal-002.C97NKDzP.wav",
+            "filename": "chibishikiji-normal-002.C97NKDzP.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chibishikiji-normal-003.BJl7tbi4.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chibishikiji-normal-003.BJl7tbi4.wav",
+            "filename": "chibishikiji-normal-003.BJl7tbi4.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "櫻歌ミコ",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ouka_miko-normal-001.oXjhcDJ0.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ouka_miko-normal-001.oXjhcDJ0.wav",
+            "filename": "ouka_miko-normal-001.oXjhcDJ0.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ouka_miko-normal-002.BJQ5IY2o.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ouka_miko-normal-002.BJQ5IY2o.wav",
+            "filename": "ouka_miko-normal-002.BJQ5IY2o.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ouka_miko-normal-003.CAA7YVAd.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ouka_miko-normal-003.CAA7YVAd.wav",
+            "filename": "ouka_miko-normal-003.CAA7YVAd.wav"
+          }
+        ]
+      },
+      {
+        "style": "第二形態",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ouka_miko-2nd-001.DzN4usKR.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ouka_miko-2nd-001.DzN4usKR.wav",
+            "filename": "ouka_miko-2nd-001.DzN4usKR.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ouka_miko-2nd-002.BG_wz4OM.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ouka_miko-2nd-002.BG_wz4OM.wav",
+            "filename": "ouka_miko-2nd-002.BG_wz4OM.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ouka_miko-2nd-003.BhGfKEjv.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ouka_miko-2nd-003.BhGfKEjv.wav",
+            "filename": "ouka_miko-2nd-003.BhGfKEjv.wav"
+          }
+        ]
+      },
+      {
+        "style": "ロリ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ouka_miko-loli-001.4F3lpGvY.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ouka_miko-loli-001.4F3lpGvY.wav",
+            "filename": "ouka_miko-loli-001.4F3lpGvY.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ouka_miko-loli-002.CywujGLz.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ouka_miko-loli-002.CywujGLz.wav",
+            "filename": "ouka_miko-loli-002.CywujGLz.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ouka_miko-loli-003.BocPX_mC.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ouka_miko-loli-003.BocPX_mC.wav",
+            "filename": "ouka_miko-loli-003.BocPX_mC.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "小夜/SAYO",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/sayo-normal-001.CuUywNuw.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/sayo-normal-001.CuUywNuw.wav",
+            "filename": "sayo-normal-001.CuUywNuw.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/sayo-normal-002.tG60IxRK.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/sayo-normal-002.tG60IxRK.wav",
+            "filename": "sayo-normal-002.tG60IxRK.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/sayo-normal-003.Bka85fEl.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/sayo-normal-003.Bka85fEl.wav",
+            "filename": "sayo-normal-003.Bka85fEl.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "ナースロボ＿タイプＴ",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nurserobo_typet-normal-001.CXxGLTvZ.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nurserobo_typet-normal-001.CXxGLTvZ.wav",
+            "filename": "nurserobo_typet-normal-001.CXxGLTvZ.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nurserobo_typet-normal-002.CYzPGBqy.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nurserobo_typet-normal-002.CYzPGBqy.wav",
+            "filename": "nurserobo_typet-normal-002.CYzPGBqy.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nurserobo_typet-normal-003.C-tPKx2I.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nurserobo_typet-normal-003.C-tPKx2I.wav",
+            "filename": "nurserobo_typet-normal-003.C-tPKx2I.wav"
+          }
+        ]
+      },
+      {
+        "style": "楽々",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nurserobo_typet-fun-001.D_RAnRET.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nurserobo_typet-fun-001.D_RAnRET.wav",
+            "filename": "nurserobo_typet-fun-001.D_RAnRET.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nurserobo_typet-fun-002.DYcLzRNy.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nurserobo_typet-fun-002.DYcLzRNy.wav",
+            "filename": "nurserobo_typet-fun-002.DYcLzRNy.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nurserobo_typet-fun-003.CRePgRF2.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nurserobo_typet-fun-003.CRePgRF2.wav",
+            "filename": "nurserobo_typet-fun-003.CRePgRF2.wav"
+          }
+        ]
+      },
+      {
+        "style": "恐怖",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nurserobo_typet-fear-001.DlOi-upK.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nurserobo_typet-fear-001.DlOi-upK.wav",
+            "filename": "nurserobo_typet-fear-001.DlOi-upK.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nurserobo_typet-fear-002.DFYj9RVV.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nurserobo_typet-fear-002.DFYj9RVV.wav",
+            "filename": "nurserobo_typet-fear-002.DFYj9RVV.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nurserobo_typet-fear-003.CJ0-9XLq.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nurserobo_typet-fear-003.CJ0-9XLq.wav",
+            "filename": "nurserobo_typet-fear-003.CJ0-9XLq.wav"
+          }
+        ]
+      },
+      {
+        "style": "内緒話",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nurserobo_typet-whis-001.M2dZbbJy.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nurserobo_typet-whis-001.M2dZbbJy.wav",
+            "filename": "nurserobo_typet-whis-001.M2dZbbJy.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nurserobo_typet-whis-002.DER0yqC7.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nurserobo_typet-whis-002.DER0yqC7.wav",
+            "filename": "nurserobo_typet-whis-002.DER0yqC7.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nurserobo_typet-whis-003.CB9DgAx3.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nurserobo_typet-whis-003.CB9DgAx3.wav",
+            "filename": "nurserobo_typet-whis-003.CB9DgAx3.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "†聖騎士 紅桜†",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/horinaito_benizakura-normal-001.BKcpJfg4.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/horinaito_benizakura-normal-001.BKcpJfg4.wav",
+            "filename": "horinaito_benizakura-normal-001.BKcpJfg4.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/horinaito_benizakura-normal-002.CGs4sfOS.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/horinaito_benizakura-normal-002.CGs4sfOS.wav",
+            "filename": "horinaito_benizakura-normal-002.CGs4sfOS.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/horinaito_benizakura-normal-003.r84m2G0X.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/horinaito_benizakura-normal-003.r84m2G0X.wav",
+            "filename": "horinaito_benizakura-normal-003.r84m2G0X.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "雀松朱司",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/wakamatsu_akashi-normal-001.DhfXzKmi.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/wakamatsu_akashi-normal-001.DhfXzKmi.wav",
+            "filename": "wakamatsu_akashi-normal-001.DhfXzKmi.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/wakamatsu_akashi-normal-002.CGLZyLYm.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/wakamatsu_akashi-normal-002.CGLZyLYm.wav",
+            "filename": "wakamatsu_akashi-normal-002.CGLZyLYm.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/wakamatsu_akashi-normal-003.DxKaToJd.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/wakamatsu_akashi-normal-003.DxKaToJd.wav",
+            "filename": "wakamatsu_akashi-normal-003.DxKaToJd.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "麒ヶ島宗麟",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kigashima_sourin-normal-001.eR4fqU3e.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kigashima_sourin-normal-001.eR4fqU3e.wav",
+            "filename": "kigashima_sourin-normal-001.eR4fqU3e.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kigashima_sourin-normal-002.CKthhz0s.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kigashima_sourin-normal-002.CKthhz0s.wav",
+            "filename": "kigashima_sourin-normal-002.CKthhz0s.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kigashima_sourin-normal-003.CH7o-s_d.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kigashima_sourin-normal-003.CH7o-s_d.wav",
+            "filename": "kigashima_sourin-normal-003.CH7o-s_d.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "春歌ナナ",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/haruka_nana-normal-001.Djz35eHj.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/haruka_nana-normal-001.Djz35eHj.wav",
+            "filename": "haruka_nana-normal-001.Djz35eHj.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/haruka_nana-normal-002.BX5gkL57.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/haruka_nana-normal-002.BX5gkL57.wav",
+            "filename": "haruka_nana-normal-002.BX5gkL57.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/haruka_nana-normal-003.ROg1yyuJ.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/haruka_nana-normal-003.ROg1yyuJ.wav",
+            "filename": "haruka_nana-normal-003.ROg1yyuJ.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "猫使アル",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_aru-normal-001.ChdMH455.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_aru-normal-001.ChdMH455.wav",
+            "filename": "nekotsuka_aru-normal-001.ChdMH455.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_aru-normal-002.CTAfp-W1.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_aru-normal-002.CTAfp-W1.wav",
+            "filename": "nekotsuka_aru-normal-002.CTAfp-W1.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_aru-normal-003.B8ap1iRq.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_aru-normal-003.B8ap1iRq.wav",
+            "filename": "nekotsuka_aru-normal-003.B8ap1iRq.wav"
+          }
+        ]
+      },
+      {
+        "style": "おちつき",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_aru-ochitsuki-001.DZbsNpv3.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_aru-ochitsuki-001.DZbsNpv3.wav",
+            "filename": "nekotsuka_aru-ochitsuki-001.DZbsNpv3.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_aru-ochitsuki-002.KtsT7dCq.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_aru-ochitsuki-002.KtsT7dCq.wav",
+            "filename": "nekotsuka_aru-ochitsuki-002.KtsT7dCq.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_aru-ochitsuki-003.eeLtRUEi.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_aru-ochitsuki-003.eeLtRUEi.wav",
+            "filename": "nekotsuka_aru-ochitsuki-003.eeLtRUEi.wav"
+          }
+        ]
+      },
+      {
+        "style": "うきうき",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_aru-fun-001.BAbw7K_4.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_aru-fun-001.BAbw7K_4.wav",
+            "filename": "nekotsuka_aru-fun-001.BAbw7K_4.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_aru-fun-002.fTl4L2o0.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_aru-fun-002.fTl4L2o0.wav",
+            "filename": "nekotsuka_aru-fun-002.fTl4L2o0.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_aru-fun-003.BOJuuT6d.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_aru-fun-003.BOJuuT6d.wav",
+            "filename": "nekotsuka_aru-fun-003.BOJuuT6d.wav"
+          }
+        ]
+      },
+      {
+        "style": "つよつよ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_aru-tsuyotsuyo-001.D62DVTjY.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_aru-tsuyotsuyo-001.D62DVTjY.wav",
+            "filename": "nekotsuka_aru-tsuyotsuyo-001.D62DVTjY.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_aru-tsuyotsuyo-002.CLL-lel9.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_aru-tsuyotsuyo-002.CLL-lel9.wav",
+            "filename": "nekotsuka_aru-tsuyotsuyo-002.CLL-lel9.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_aru-tsuyotsuyo-003.fQK0k7-4.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_aru-tsuyotsuyo-003.fQK0k7-4.wav",
+            "filename": "nekotsuka_aru-tsuyotsuyo-003.fQK0k7-4.wav"
+          }
+        ]
+      },
+      {
+        "style": "へろへろ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_aru-herohero-001.CYP1N5T6.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_aru-herohero-001.CYP1N5T6.wav",
+            "filename": "nekotsuka_aru-herohero-001.CYP1N5T6.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_aru-herohero-002.LihZQVlt.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_aru-herohero-002.LihZQVlt.wav",
+            "filename": "nekotsuka_aru-herohero-002.LihZQVlt.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_aru-herohero-003.CveDpagu.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_aru-herohero-003.CveDpagu.wav",
+            "filename": "nekotsuka_aru-herohero-003.CveDpagu.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "猫使ビィ",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_bi-normal-001.BsAxW9BH.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_bi-normal-001.BsAxW9BH.wav",
+            "filename": "nekotsuka_bi-normal-001.BsAxW9BH.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_bi-normal-002.TuM75gnW.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_bi-normal-002.TuM75gnW.wav",
+            "filename": "nekotsuka_bi-normal-002.TuM75gnW.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_bi-normal-003.BYu3G7zm.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_bi-normal-003.BYu3G7zm.wav",
+            "filename": "nekotsuka_bi-normal-003.BYu3G7zm.wav"
+          }
+        ]
+      },
+      {
+        "style": "おちつき",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_bi-ochitsuki-001.DL2P3JH6.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_bi-ochitsuki-001.DL2P3JH6.wav",
+            "filename": "nekotsuka_bi-ochitsuki-001.DL2P3JH6.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_bi-ochitsuki-002.BOQ3eRsf.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_bi-ochitsuki-002.BOQ3eRsf.wav",
+            "filename": "nekotsuka_bi-ochitsuki-002.BOQ3eRsf.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_bi-ochitsuki-003.BHaqGvTu.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_bi-ochitsuki-003.BHaqGvTu.wav",
+            "filename": "nekotsuka_bi-ochitsuki-003.BHaqGvTu.wav"
+          }
+        ]
+      },
+      {
+        "style": "人見知り",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_bi-shy-001.Bt_kThzx.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_bi-shy-001.Bt_kThzx.wav",
+            "filename": "nekotsuka_bi-shy-001.Bt_kThzx.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_bi-shy-002.A0GBuZjj.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_bi-shy-002.A0GBuZjj.wav",
+            "filename": "nekotsuka_bi-shy-002.A0GBuZjj.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_bi-shy-003.F35HM4Zp.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_bi-shy-003.F35HM4Zp.wav",
+            "filename": "nekotsuka_bi-shy-003.F35HM4Zp.wav"
+          }
+        ]
+      },
+      {
+        "style": "つよつよ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_bi-tsuyotsuyo-001.DHacAjeX.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_bi-tsuyotsuyo-001.DHacAjeX.wav",
+            "filename": "nekotsuka_bi-tsuyotsuyo-001.DHacAjeX.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_bi-tsuyotsuyo-002.Bn_wIMyw.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_bi-tsuyotsuyo-002.Bn_wIMyw.wav",
+            "filename": "nekotsuka_bi-tsuyotsuyo-002.Bn_wIMyw.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/nekotsuka_bi-tsuyotsuyo-003.B9fpOqu-.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/nekotsuka_bi-tsuyotsuyo-003.B9fpOqu-.wav",
+            "filename": "nekotsuka_bi-tsuyotsuyo-003.B9fpOqu-.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "中国うさぎ",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chugoku_usagi-normal-001.C3EN6jm8.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chugoku_usagi-normal-001.C3EN6jm8.wav",
+            "filename": "chugoku_usagi-normal-001.C3EN6jm8.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chugoku_usagi-normal-002.Brl_Vkzn.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chugoku_usagi-normal-002.Brl_Vkzn.wav",
+            "filename": "chugoku_usagi-normal-002.Brl_Vkzn.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chugoku_usagi-normal-003.DGudv14w.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chugoku_usagi-normal-003.DGudv14w.wav",
+            "filename": "chugoku_usagi-normal-003.DGudv14w.wav"
+          }
+        ]
+      },
+      {
+        "style": "おどろき",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chugoku_usagi-surprise-001.BGhoJzvw.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chugoku_usagi-surprise-001.BGhoJzvw.wav",
+            "filename": "chugoku_usagi-surprise-001.BGhoJzvw.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chugoku_usagi-surprise-002.CYuKuGc3.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chugoku_usagi-surprise-002.CYuKuGc3.wav",
+            "filename": "chugoku_usagi-surprise-002.CYuKuGc3.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chugoku_usagi-surprise-003.B4VuBv_w.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chugoku_usagi-surprise-003.B4VuBv_w.wav",
+            "filename": "chugoku_usagi-surprise-003.B4VuBv_w.wav"
+          }
+        ]
+      },
+      {
+        "style": "こわがり",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chugoku_usagi-fear-001.F_ssXqFX.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chugoku_usagi-fear-001.F_ssXqFX.wav",
+            "filename": "chugoku_usagi-fear-001.F_ssXqFX.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chugoku_usagi-fear-002.rZ1flEMg.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chugoku_usagi-fear-002.rZ1flEMg.wav",
+            "filename": "chugoku_usagi-fear-002.rZ1flEMg.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chugoku_usagi-fear-003.Bzb3om3K.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chugoku_usagi-fear-003.Bzb3om3K.wav",
+            "filename": "chugoku_usagi-fear-003.Bzb3om3K.wav"
+          }
+        ]
+      },
+      {
+        "style": "へろへろ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chugoku_usagi-tired-001.Bl6IHm9b.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chugoku_usagi-tired-001.Bl6IHm9b.wav",
+            "filename": "chugoku_usagi-tired-001.Bl6IHm9b.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chugoku_usagi-tired-002.o3G7PQxy.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chugoku_usagi-tired-002.o3G7PQxy.wav",
+            "filename": "chugoku_usagi-tired-002.o3G7PQxy.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chugoku_usagi-tired-003.BJ8_QQEs.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chugoku_usagi-tired-003.BJ8_QQEs.wav",
+            "filename": "chugoku_usagi-tired-003.BJ8_QQEs.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "栗田まろん",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kurita_maron-normal-001.BnsdCAWe.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kurita_maron-normal-001.BnsdCAWe.wav",
+            "filename": "kurita_maron-normal-001.BnsdCAWe.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kurita_maron-normal-002.ZF-rFjND.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kurita_maron-normal-002.ZF-rFjND.wav",
+            "filename": "kurita_maron-normal-002.ZF-rFjND.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kurita_maron-normal-003.DMSlkdFA.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kurita_maron-normal-003.DMSlkdFA.wav",
+            "filename": "kurita_maron-normal-003.DMSlkdFA.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "あいえるたん",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aierutan-normal-001.B0uhQfzg.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aierutan-normal-001.B0uhQfzg.wav",
+            "filename": "aierutan-normal-001.B0uhQfzg.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aierutan-normal-002.Bdj-lrYT.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aierutan-normal-002.Bdj-lrYT.wav",
+            "filename": "aierutan-normal-002.Bdj-lrYT.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/aierutan-normal-003.BNvIssAd.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/aierutan-normal-003.BNvIssAd.wav",
+            "filename": "aierutan-normal-003.BNvIssAd.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "満別花丸",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/manbetsu_hanamaru-normal-001.DMP8RS9N.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/manbetsu_hanamaru-normal-001.DMP8RS9N.wav",
+            "filename": "manbetsu_hanamaru-normal-001.DMP8RS9N.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/manbetsu_hanamaru-normal-002.DffM8nIa.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/manbetsu_hanamaru-normal-002.DffM8nIa.wav",
+            "filename": "manbetsu_hanamaru-normal-002.DffM8nIa.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/manbetsu_hanamaru-normal-003.BKALQEeL.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/manbetsu_hanamaru-normal-003.BKALQEeL.wav",
+            "filename": "manbetsu_hanamaru-normal-003.BKALQEeL.wav"
+          }
+        ]
+      },
+      {
+        "style": "元気",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/manbetsu_hanamaru-fun-001.KwRnJ5Jj.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/manbetsu_hanamaru-fun-001.KwRnJ5Jj.wav",
+            "filename": "manbetsu_hanamaru-fun-001.KwRnJ5Jj.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/manbetsu_hanamaru-fun-002.BHw0tG_q.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/manbetsu_hanamaru-fun-002.BHw0tG_q.wav",
+            "filename": "manbetsu_hanamaru-fun-002.BHw0tG_q.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/manbetsu_hanamaru-fun-003.D9BwjB-u.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/manbetsu_hanamaru-fun-003.D9BwjB-u.wav",
+            "filename": "manbetsu_hanamaru-fun-003.D9BwjB-u.wav"
+          }
+        ]
+      },
+      {
+        "style": "ささやき",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/manbetsu_hanamaru-whis-001.m8Q8_T66.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/manbetsu_hanamaru-whis-001.m8Q8_T66.wav",
+            "filename": "manbetsu_hanamaru-whis-001.m8Q8_T66.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/manbetsu_hanamaru-whis-002.CbrgJhbT.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/manbetsu_hanamaru-whis-002.CbrgJhbT.wav",
+            "filename": "manbetsu_hanamaru-whis-002.CbrgJhbT.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/manbetsu_hanamaru-whis-003.BnaeAM6N.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/manbetsu_hanamaru-whis-003.BnaeAM6N.wav",
+            "filename": "manbetsu_hanamaru-whis-003.BnaeAM6N.wav"
+          }
+        ]
+      },
+      {
+        "style": "ぶりっ子",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/manbetsu_hanamaru-cute-001.CHLhmsBh.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/manbetsu_hanamaru-cute-001.CHLhmsBh.wav",
+            "filename": "manbetsu_hanamaru-cute-001.CHLhmsBh.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/manbetsu_hanamaru-cute-002.BK_aO2Zt.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/manbetsu_hanamaru-cute-002.BK_aO2Zt.wav",
+            "filename": "manbetsu_hanamaru-cute-002.BK_aO2Zt.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/manbetsu_hanamaru-cute-003.BKGVAYa7.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/manbetsu_hanamaru-cute-003.BKGVAYa7.wav",
+            "filename": "manbetsu_hanamaru-cute-003.BKGVAYa7.wav"
+          }
+        ]
+      },
+      {
+        "style": "ボーイ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/manbetsu_hanamaru-boy-001.BcHkLYR_.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/manbetsu_hanamaru-boy-001.BcHkLYR_.wav",
+            "filename": "manbetsu_hanamaru-boy-001.BcHkLYR_.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/manbetsu_hanamaru-boy-002.IuYHTKBm.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/manbetsu_hanamaru-boy-002.IuYHTKBm.wav",
+            "filename": "manbetsu_hanamaru-boy-002.IuYHTKBm.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/manbetsu_hanamaru-boy-003.CFGV4KKI.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/manbetsu_hanamaru-boy-003.CFGV4KKI.wav",
+            "filename": "manbetsu_hanamaru-boy-003.CFGV4KKI.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "琴詠ニア",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kotoyomi_nia-normal-001.WUPMD6gE.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kotoyomi_nia-normal-001.WUPMD6gE.wav",
+            "filename": "kotoyomi_nia-normal-001.WUPMD6gE.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kotoyomi_nia-normal-002.CsjzAEth.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kotoyomi_nia-normal-002.CsjzAEth.wav",
+            "filename": "kotoyomi_nia-normal-002.CsjzAEth.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kotoyomi_nia-normal-003.DMtxOPMA.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kotoyomi_nia-normal-003.DMtxOPMA.wav",
+            "filename": "kotoyomi_nia-normal-003.DMtxOPMA.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "Voidoll",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/voidoll-01.qTSjG2n3.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/voidoll-01.qTSjG2n3.wav",
+            "filename": "voidoll-01.qTSjG2n3.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/voidoll-02.COVow3UI.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/voidoll-02.COVow3UI.wav",
+            "filename": "voidoll-02.COVow3UI.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/voidoll-04.DqzqbTP3.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/voidoll-04.DqzqbTP3.wav",
+            "filename": "voidoll-04.DqzqbTP3.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "ぞん子",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zonko-normal-001.CZErT2gJ.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zonko-normal-001.CZErT2gJ.wav",
+            "filename": "zonko-normal-001.CZErT2gJ.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zonko-normal-002.kc_E8QTd.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zonko-normal-002.kc_E8QTd.wav",
+            "filename": "zonko-normal-002.kc_E8QTd.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zonko-normal-003.BRgd98ys.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zonko-normal-003.BRgd98ys.wav",
+            "filename": "zonko-normal-003.BRgd98ys.wav"
+          }
+        ]
+      },
+      {
+        "style": "低血圧",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zonko-relax-001.BiI2ZFkC.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zonko-relax-001.BiI2ZFkC.wav",
+            "filename": "zonko-relax-001.BiI2ZFkC.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zonko-relax-002.D_WE71Wz.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zonko-relax-002.D_WE71Wz.wav",
+            "filename": "zonko-relax-002.D_WE71Wz.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zonko-relax-003.Ba8kOux-.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zonko-relax-003.Ba8kOux-.wav",
+            "filename": "zonko-relax-003.Ba8kOux-.wav"
+          }
+        ]
+      },
+      {
+        "style": "覚醒",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zonko-eager-001.BNIa2Qpy.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zonko-eager-001.BNIa2Qpy.wav",
+            "filename": "zonko-eager-001.BNIa2Qpy.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zonko-eager-002.DpWmmdKf.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zonko-eager-002.DpWmmdKf.wav",
+            "filename": "zonko-eager-002.DpWmmdKf.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zonko-eager-003.DXNIqh7h.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zonko-eager-003.DXNIqh7h.wav",
+            "filename": "zonko-eager-003.DXNIqh7h.wav"
+          }
+        ]
+      },
+      {
+        "style": "実況風",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zonko-jikkyo-001.B9xvwqtC.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zonko-jikkyo-001.B9xvwqtC.wav",
+            "filename": "zonko-jikkyo-001.B9xvwqtC.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zonko-jikkyo-002.C7VVldTC.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zonko-jikkyo-002.C7VVldTC.wav",
+            "filename": "zonko-jikkyo-002.C7VVldTC.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/zonko-jikkyo-003.DSJTSCjj.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/zonko-jikkyo-003.DSJTSCjj.wav",
+            "filename": "zonko-jikkyo-003.DSJTSCjj.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "中部つるぎ",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chubu_tsurugi-normal-001.ObiOfQfq.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chubu_tsurugi-normal-001.ObiOfQfq.wav",
+            "filename": "chubu_tsurugi-normal-001.ObiOfQfq.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chubu_tsurugi-normal-002.D_txtHu9.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chubu_tsurugi-normal-002.D_txtHu9.wav",
+            "filename": "chubu_tsurugi-normal-002.D_txtHu9.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chubu_tsurugi-normal-003.uFNZNHPU.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chubu_tsurugi-normal-003.uFNZNHPU.wav",
+            "filename": "chubu_tsurugi-normal-003.uFNZNHPU.wav"
+          }
+        ]
+      },
+      {
+        "style": "怒り",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chubu_tsurugi-angry-001.bjSPEPTF.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chubu_tsurugi-angry-001.bjSPEPTF.wav",
+            "filename": "chubu_tsurugi-angry-001.bjSPEPTF.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chubu_tsurugi-angry-002.BkEmevJA.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chubu_tsurugi-angry-002.BkEmevJA.wav",
+            "filename": "chubu_tsurugi-angry-002.BkEmevJA.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chubu_tsurugi-angry-003.Bn24Gx79.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chubu_tsurugi-angry-003.Bn24Gx79.wav",
+            "filename": "chubu_tsurugi-angry-003.Bn24Gx79.wav"
+          }
+        ]
+      },
+      {
+        "style": "ヒソヒソ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chubu_tsurugi-hiso-001.CTfU-TIh.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chubu_tsurugi-hiso-001.CTfU-TIh.wav",
+            "filename": "chubu_tsurugi-hiso-001.CTfU-TIh.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chubu_tsurugi-hiso-002.4uozmZP1.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chubu_tsurugi-hiso-002.4uozmZP1.wav",
+            "filename": "chubu_tsurugi-hiso-002.4uozmZP1.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chubu_tsurugi-hiso-003.Y7Rqonok.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chubu_tsurugi-hiso-003.Y7Rqonok.wav",
+            "filename": "chubu_tsurugi-hiso-003.Y7Rqonok.wav"
+          }
+        ]
+      },
+      {
+        "style": "おどおど",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chubu_tsurugi-fear-001.RiCyCvDo.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chubu_tsurugi-fear-001.RiCyCvDo.wav",
+            "filename": "chubu_tsurugi-fear-001.RiCyCvDo.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chubu_tsurugi-fear-002.CSTVaF79.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chubu_tsurugi-fear-002.CSTVaF79.wav",
+            "filename": "chubu_tsurugi-fear-002.CSTVaF79.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chubu_tsurugi-fear-003.BGlXMe7V.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chubu_tsurugi-fear-003.BGlXMe7V.wav",
+            "filename": "chubu_tsurugi-fear-003.BGlXMe7V.wav"
+          }
+        ]
+      },
+      {
+        "style": "絶望と敗北",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chubu_tsurugi-guttural-001.LB5uIXA6.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chubu_tsurugi-guttural-001.LB5uIXA6.wav",
+            "filename": "chubu_tsurugi-guttural-001.LB5uIXA6.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chubu_tsurugi-guttural-002.CP80kP1Z.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chubu_tsurugi-guttural-002.CP80kP1Z.wav",
+            "filename": "chubu_tsurugi-guttural-002.CP80kP1Z.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/chubu_tsurugi-guttural-003.Crx6Y_MM.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/chubu_tsurugi-guttural-003.Crx6Y_MM.wav",
+            "filename": "chubu_tsurugi-guttural-003.Crx6Y_MM.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "離途",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/rito-normal-001.ajMhwAku.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/rito-normal-001.ajMhwAku.wav",
+            "filename": "rito-normal-001.ajMhwAku.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/rito-normal-002.DjXq0kMl.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/rito-normal-002.DjXq0kMl.wav",
+            "filename": "rito-normal-002.DjXq0kMl.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/rito-normal-003.BiypJtHc.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/rito-normal-003.BiypJtHc.wav",
+            "filename": "rito-normal-003.BiypJtHc.wav"
+          }
+        ]
+      },
+      {
+        "style": "シリアス",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/rito-serious-001.CBCRtV_d.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/rito-serious-001.CBCRtV_d.wav",
+            "filename": "rito-serious-001.CBCRtV_d.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/rito-serious-002.13esjEKL.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/rito-serious-002.13esjEKL.wav",
+            "filename": "rito-serious-002.13esjEKL.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/rito-serious-003.BJue72Yv.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/rito-serious-003.BJue72Yv.wav",
+            "filename": "rito-serious-003.BJue72Yv.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "黒沢冴白",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kurosawa_kohaku-normal-001.COe55NYP.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kurosawa_kohaku-normal-001.COe55NYP.wav",
+            "filename": "kurosawa_kohaku-normal-001.COe55NYP.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kurosawa_kohaku-normal-002.8Q_qAA5x.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kurosawa_kohaku-normal-002.8Q_qAA5x.wav",
+            "filename": "kurosawa_kohaku-normal-002.8Q_qAA5x.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/kurosawa_kohaku-normal-003.NFQ9ZUlA.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/kurosawa_kohaku-normal-003.NFQ9ZUlA.wav",
+            "filename": "kurosawa_kohaku-normal-003.NFQ9ZUlA.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "ユーレイちゃん",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yureichan-normal-001.D_4DJof6.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yureichan-normal-001.D_4DJof6.wav",
+            "filename": "yureichan-normal-001.D_4DJof6.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yureichan-normal-002.Bac_PDep.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yureichan-normal-002.Bac_PDep.wav",
+            "filename": "yureichan-normal-002.Bac_PDep.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yureichan-normal-003.DQTFPX2G.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yureichan-normal-003.DQTFPX2G.wav",
+            "filename": "yureichan-normal-003.DQTFPX2G.wav"
+          }
+        ]
+      },
+      {
+        "style": "甘々",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yureichan-ama-001.Dx0MlFOl.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yureichan-ama-001.Dx0MlFOl.wav",
+            "filename": "yureichan-ama-001.Dx0MlFOl.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yureichan-ama-002.DJ5AUWuD.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yureichan-ama-002.DJ5AUWuD.wav",
+            "filename": "yureichan-ama-002.DJ5AUWuD.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yureichan-ama-003.FdcE4Q8s.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yureichan-ama-003.FdcE4Q8s.wav",
+            "filename": "yureichan-ama-003.FdcE4Q8s.wav"
+          }
+        ]
+      },
+      {
+        "style": "哀しみ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yureichan-sad-001.BAY7rIAC.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yureichan-sad-001.BAY7rIAC.wav",
+            "filename": "yureichan-sad-001.BAY7rIAC.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yureichan-sad-002.t9PnRdTq.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yureichan-sad-002.t9PnRdTq.wav",
+            "filename": "yureichan-sad-002.t9PnRdTq.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yureichan-sad-003.Dy-DK3r5.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yureichan-sad-003.Dy-DK3r5.wav",
+            "filename": "yureichan-sad-003.Dy-DK3r5.wav"
+          }
+        ]
+      },
+      {
+        "style": "ささやき",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yureichan-whisper-001.BFoUgzl6.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yureichan-whisper-001.BFoUgzl6.wav",
+            "filename": "yureichan-whisper-001.BFoUgzl6.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yureichan-whisper-002.B0jR1ePX.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yureichan-whisper-002.B0jR1ePX.wav",
+            "filename": "yureichan-whisper-002.B0jR1ePX.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yureichan-whisper-003.DwKGBBnY.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yureichan-whisper-003.DwKGBBnY.wav",
+            "filename": "yureichan-whisper-003.DwKGBBnY.wav"
+          }
+        ]
+      },
+      {
+        "style": "ツクモちゃん",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yureichan-tsukumo-001.BkSO2X4V.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yureichan-tsukumo-001.BkSO2X4V.wav",
+            "filename": "yureichan-tsukumo-001.BkSO2X4V.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yureichan-tsukumo-002.DS90t8rB.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yureichan-tsukumo-002.DS90t8rB.wav",
+            "filename": "yureichan-tsukumo-002.DS90t8rB.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yureichan-tsukumo-003.DgTaNCO5.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yureichan-tsukumo-003.DgTaNCO5.wav",
+            "filename": "yureichan-tsukumo-003.DgTaNCO5.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "東北ずん子",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/tohoku_zunko-normal-001.DtpH542d.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/tohoku_zunko-normal-001.DtpH542d.wav",
+            "filename": "tohoku_zunko-normal-001.DtpH542d.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/tohoku_zunko-normal-002.Dau9SZwX.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/tohoku_zunko-normal-002.Dau9SZwX.wav",
+            "filename": "tohoku_zunko-normal-002.Dau9SZwX.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/tohoku_zunko-normal-003.JrojRiRI.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/tohoku_zunko-normal-003.JrojRiRI.wav",
+            "filename": "tohoku_zunko-normal-003.JrojRiRI.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "東北きりたん",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/tohoku_kiritan-normal-001.DKz_sLUJ.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/tohoku_kiritan-normal-001.DKz_sLUJ.wav",
+            "filename": "tohoku_kiritan-normal-001.DKz_sLUJ.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/tohoku_kiritan-normal-002.CyGA-X_u.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/tohoku_kiritan-normal-002.CyGA-X_u.wav",
+            "filename": "tohoku_kiritan-normal-002.CyGA-X_u.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/tohoku_kiritan-normal-003.C64wDy8k.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/tohoku_kiritan-normal-003.C64wDy8k.wav",
+            "filename": "tohoku_kiritan-normal-003.C64wDy8k.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "東北イタコ",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/tohoku_itako-normal-001.BON5PKOM.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/tohoku_itako-normal-001.BON5PKOM.wav",
+            "filename": "tohoku_itako-normal-001.BON5PKOM.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/tohoku_itako-normal-002.BDSTu1Bn.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/tohoku_itako-normal-002.BDSTu1Bn.wav",
+            "filename": "tohoku_itako-normal-002.BDSTu1Bn.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/tohoku_itako-normal-003.Dl4ThFaH.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/tohoku_itako-normal-003.Dl4ThFaH.wav",
+            "filename": "tohoku_itako-normal-003.Dl4ThFaH.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "あんこもん",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ankomon-normal-001.B0b14wwF.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ankomon-normal-001.B0b14wwF.wav",
+            "filename": "ankomon-normal-001.B0b14wwF.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ankomon-normal-002.LjHa3rMI.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ankomon-normal-002.LjHa3rMI.wav",
+            "filename": "ankomon-normal-002.LjHa3rMI.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ankomon-normal-003.mj4prNJU.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ankomon-normal-003.mj4prNJU.wav",
+            "filename": "ankomon-normal-003.mj4prNJU.wav"
+          }
+        ]
+      },
+      {
+        "style": "つよつよ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ankomon-power-001.CLZ43b_Y.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ankomon-power-001.CLZ43b_Y.wav",
+            "filename": "ankomon-power-001.CLZ43b_Y.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ankomon-power-002.DntRjmgs.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ankomon-power-002.DntRjmgs.wav",
+            "filename": "ankomon-power-002.DntRjmgs.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ankomon-power-003.DBTFFPjH.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ankomon-power-003.DBTFFPjH.wav",
+            "filename": "ankomon-power-003.DBTFFPjH.wav"
+          }
+        ]
+      },
+      {
+        "style": "よわよわ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ankomon-weak-001.DdI8Ie5i.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ankomon-weak-001.DdI8Ie5i.wav",
+            "filename": "ankomon-weak-001.DdI8Ie5i.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ankomon-weak-002.CCShQI0u.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ankomon-weak-002.CCShQI0u.wav",
+            "filename": "ankomon-weak-002.CCShQI0u.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ankomon-weak-003.Ch15jQVN.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ankomon-weak-003.Ch15jQVN.wav",
+            "filename": "ankomon-weak-003.Ch15jQVN.wav"
+          }
+        ]
+      },
+      {
+        "style": "けだるげ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ankomon-darui-001.jSuCJNVt.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ankomon-darui-001.jSuCJNVt.wav",
+            "filename": "ankomon-darui-001.jSuCJNVt.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ankomon-darui-002.CMjkcEDb.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ankomon-darui-002.CMjkcEDb.wav",
+            "filename": "ankomon-darui-002.CMjkcEDb.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ankomon-darui-003.B4u8jPiR.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ankomon-darui-003.B4u8jPiR.wav",
+            "filename": "ankomon-darui-003.B4u8jPiR.wav"
+          }
+        ]
+      },
+      {
+        "style": "ささやき",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ankomon-whisper-001.7Z6EISdy.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ankomon-whisper-001.7Z6EISdy.wav",
+            "filename": "ankomon-whisper-001.7Z6EISdy.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ankomon-whisper-002.DW2nyamL.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ankomon-whisper-002.DW2nyamL.wav",
+            "filename": "ankomon-whisper-002.DW2nyamL.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/ankomon-whisper-003.BHRKKL40.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/ankomon-whisper-003.BHRKKL40.wav",
+            "filename": "ankomon-whisper-003.BHRKKL40.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "夜語トバリ",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yogatari_tobari-normal-001.B6aCRZEN.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yogatari_tobari-normal-001.B6aCRZEN.wav",
+            "filename": "yogatari_tobari-normal-001.B6aCRZEN.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yogatari_tobari-normal-002.D8y3mxFa.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yogatari_tobari-normal-002.D8y3mxFa.wav",
+            "filename": "yogatari_tobari-normal-002.D8y3mxFa.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yogatari_tobari-normal-003.Cf8pOhvY.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yogatari_tobari-normal-003.Cf8pOhvY.wav",
+            "filename": "yogatari_tobari-normal-003.Cf8pOhvY.wav"
+          }
+        ]
+      },
+      {
+        "style": "明るい",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yogatari_tobari-cheerful-001.bc48zy4D.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yogatari_tobari-cheerful-001.bc48zy4D.wav",
+            "filename": "yogatari_tobari-cheerful-001.bc48zy4D.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yogatari_tobari-cheerful-002.zwIZqEpp.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yogatari_tobari-cheerful-002.zwIZqEpp.wav",
+            "filename": "yogatari_tobari-cheerful-002.zwIZqEpp.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yogatari_tobari-cheerful-003.CNoKljLl.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yogatari_tobari-cheerful-003.CNoKljLl.wav",
+            "filename": "yogatari_tobari-cheerful-003.CNoKljLl.wav"
+          }
+        ]
+      },
+      {
+        "style": "哀しみ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yogatari_tobari-sad-001.0iS9_WF_.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yogatari_tobari-sad-001.0iS9_WF_.wav",
+            "filename": "yogatari_tobari-sad-001.0iS9_WF_.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yogatari_tobari-sad-002.DcM97qsG.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yogatari_tobari-sad-002.DcM97qsG.wav",
+            "filename": "yogatari_tobari-sad-002.DcM97qsG.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yogatari_tobari-sad-003.DUKlk1o0.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yogatari_tobari-sad-003.DUKlk1o0.wav",
+            "filename": "yogatari_tobari-sad-003.DUKlk1o0.wav"
+          }
+        ]
+      },
+      {
+        "style": "呆れ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yogatari_tobari-akire-001.BEVSIhLp.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yogatari_tobari-akire-001.BEVSIhLp.wav",
+            "filename": "yogatari_tobari-akire-001.BEVSIhLp.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yogatari_tobari-akire-002.COB62r0G.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yogatari_tobari-akire-002.COB62r0G.wav",
+            "filename": "yogatari_tobari-akire-002.COB62r0G.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/yogatari_tobari-akire-003.Byg-1BmF.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/yogatari_tobari-akire-003.Byg-1BmF.wav",
+            "filename": "yogatari_tobari-akire-003.Byg-1BmF.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "暁記ミタマ",
+    "styles": [
+      {
+        "style": "ノーマル",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/akatsuki_mitama-normal-001.CyMpReWX.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/akatsuki_mitama-normal-001.CyMpReWX.wav",
+            "filename": "akatsuki_mitama-normal-001.CyMpReWX.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/akatsuki_mitama-normal-002.D0KLRXzW.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/akatsuki_mitama-normal-002.D0KLRXzW.wav",
+            "filename": "akatsuki_mitama-normal-002.D0KLRXzW.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/akatsuki_mitama-normal-003.D7DC5oI5.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/akatsuki_mitama-normal-003.D7DC5oI5.wav",
+            "filename": "akatsuki_mitama-normal-003.D7DC5oI5.wav"
+          }
+        ]
+      },
+      {
+        "style": "怒り",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/akatsuki_mitama-angry-001.LDfqiy94.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/akatsuki_mitama-angry-001.LDfqiy94.wav",
+            "filename": "akatsuki_mitama-angry-001.LDfqiy94.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/akatsuki_mitama-angry-002.KVePKFLu.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/akatsuki_mitama-angry-002.KVePKFLu.wav",
+            "filename": "akatsuki_mitama-angry-002.KVePKFLu.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/akatsuki_mitama-angry-003.Cer_Uz4y.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/akatsuki_mitama-angry-003.Cer_Uz4y.wav",
+            "filename": "akatsuki_mitama-angry-003.Cer_Uz4y.wav"
+          }
+        ]
+      },
+      {
+        "style": "哀しみ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/akatsuki_mitama-sad-001.ToU1PiMk.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/akatsuki_mitama-sad-001.ToU1PiMk.wav",
+            "filename": "akatsuki_mitama-sad-001.ToU1PiMk.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/akatsuki_mitama-sad-002.C7Vrvy5y.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/akatsuki_mitama-sad-002.C7Vrvy5y.wav",
+            "filename": "akatsuki_mitama-sad-002.C7Vrvy5y.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/akatsuki_mitama-sad-003.nMdo9UJi.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/akatsuki_mitama-sad-003.nMdo9UJi.wav",
+            "filename": "akatsuki_mitama-sad-003.nMdo9UJi.wav"
+          }
+        ]
+      },
+      {
+        "style": "ささやき",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/akatsuki_mitama-whisper-001.O-Ch6rOL.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/akatsuki_mitama-whisper-001.O-Ch6rOL.wav",
+            "filename": "akatsuki_mitama-whisper-001.O-Ch6rOL.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/akatsuki_mitama-whisper-002.4I-jBlmz.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/akatsuki_mitama-whisper-002.4I-jBlmz.wav",
+            "filename": "akatsuki_mitama-whisper-002.4I-jBlmz.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/akatsuki_mitama-whisper-003.OreY9_Yj.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/akatsuki_mitama-whisper-003.OreY9_Yj.wav",
+            "filename": "akatsuki_mitama-whisper-003.OreY9_Yj.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "character": "里石ユカ",
+    "styles": [
+      {
+        "style": "つぼみ",
+        "samples": [
+          {
+            "index": 1,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/satoishi_yuka-tsubomi-001.B3a31kz3.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/satoishi_yuka-tsubomi-001.B3a31kz3.wav",
+            "filename": "satoishi_yuka-tsubomi-001.B3a31kz3.wav"
+          },
+          {
+            "index": 2,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/satoishi_yuka-tsubomi-002.Cb2n5XxY.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/satoishi_yuka-tsubomi-002.Cb2n5XxY.wav",
+            "filename": "satoishi_yuka-tsubomi-002.Cb2n5XxY.wav"
+          },
+          {
+            "index": 3,
+            "official_url": "https://voicevox.hiroshiba.jp/_astro/satoishi_yuka-tsubomi-003.BaO26M_t.wav",
+            "github_url": "https://raw.githubusercontent.com/youzoom64/voicevox-sample-cache/main/voicevox_official_samples/satoishi_yuka-tsubomi-003.BaO26M_t.wav",
+            "filename": "satoishi_yuka-tsubomi-003.BaO26M_t.wav"
+          }
+        ]
+      }
+    ]
+  }
+]
